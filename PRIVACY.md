@@ -34,4 +34,4 @@ If this policy changes, the updated version will be published at this same URL w
 
 ## Contact
 
-For questions about this policy, contact: victor.agudo@maisa.ai
+For questions about this policy, contact: victoragudo88@gmail.com

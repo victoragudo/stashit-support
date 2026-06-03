@@ -29,7 +29,7 @@ Enable "Launch at login" in Settings.
 For bug reports, feature requests, or any other questions:
 
 - Open an [issue](https://github.com/victoragudo/stashit-support/issues)
-- Email: victor.agudo@maisa.ai
+- Email: victoragudo88@gmail.com
 
 ## Privacy
 
